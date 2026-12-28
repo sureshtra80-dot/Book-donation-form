@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Book Donation Form</title>
+    </head>
+    <body>
+
+    <h1>Book Donation Form</h1>
+<div style="background-color: rgb(187, 143, 48);">
+    <p>Fill in the form below to donate your book!</p>
+    <hr>
+
+<form>
+<input type="text" id="name" placeholder="Enter your full name"><br><br>
+<input type="email" id="email" placeholder="Enter your email"><br><br>
+<input type="date" id="donation-date" placeholder="Donation Date"><br><br>
+
+<fieldset>
+    <legend>Book Details</legend>
+
+    <label for="book-title">Book Title:</label><br>
+    <input type="text" id="book-title" placeholder="Enter the book title"><br><br>
+
+    <label for="author">Author:</label><br>
+    <input type="text" id="author" placeholder="Enter the author's name"><br><br>
+
+    <label for="genre">Genre:</label><br>
+    <select id="genre">
+        <option value="">-- Select a genre --</option>
+        <option value="fiction">Fiction</option>
+        <option value="non-fiction">Non-Fiction</option>
+        <option value="biography">Biography</option>
+        <option value="science">Science</option>
+        <option value="history">History</option>
+        <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="condition">Condition of the Book:</label><br>
+    <input type="radio" name="condition" value="new"> New<br>
+    <input type="radio" name="condition" value="good"> Good<br>
+    <input type="radio" name="condition" value="fair"> Fair<br>
+    <input type="radio" name="condition" value="poor"> Poor<br><br>
+
+    <label for="notes">Additional Notes:</label><br>
+    <textarea id="notes" rows="3" cols="35" placeholder="e.g. The book has some wear on the cover."></textarea><br>
+
+    <button
+    type="submit">Submit Donation</button>
+  
+
+</form>
+
+</html>
